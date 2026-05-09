@@ -33,7 +33,7 @@ A lightweight RESTful API built with Node.js and Express.js for managing items. 
    ```
 3. Run the server:
     ```bash
-    node index.js
+    node server.js
     ```
     
     Server will start at: **http://localhost:3000**
