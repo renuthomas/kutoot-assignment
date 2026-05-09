@@ -23,8 +23,8 @@ A lightweight RESTful API built with Node.js and Express.js for managing items. 
 
 1. Clone the repository:
    ```bash
-   git clone 
-   cd inventory-api
+   git clone https://github.com/renuthomas/kutoot-assignment.git
+   cd kutoot-assignment/inventory-api
    ```
 
 2. Install dependencies:
