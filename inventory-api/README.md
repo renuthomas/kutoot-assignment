@@ -50,7 +50,7 @@ A lightweight RESTful API built with Node.js and Express.js for managing items. 
 | `PATCH`  | `/items/:id`      | Partial update               | Partial object        |
 | `DELETE` | `/items/:id`      | Delete an item               | -                     |
 
-## 📝 Example Requests
+## Example Requests
 
 ### 1. Get All Items
 ```bash
